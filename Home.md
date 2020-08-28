@@ -1,6 +1,6 @@
-Welcome to the Python-Training wiki!
+Hallo en welkom bij de Python-Traning Github:
 
-This wiki contains all the relevant information about the Python Course that we made:
+Deze wiki-pagina bevat toelichtingen over de bestanden die in het repository zijn onthouden. 
 
 Bestanden: 
 
